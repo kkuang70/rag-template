@@ -51,6 +51,22 @@ LLM_MODEL=claude-sonnet-4-5-20250929
 EMBEDDING_MODEL=text-embedding-3-small
 ```
 
+**Generate Chainlit Authentication Secret:**
+
+If you plan to use authentication (optional), generate a secret:
+
+```bash
+chainlit create-secret
+```
+
+Copy the generated secret and add it to your `.env` file:
+
+```env
+CHAINLIT_AUTH_SECRET=your_generated_secret_here
+```
+
+**Note:** Authentication is currently disabled by default in `app.py`. To enable it, uncomment the `@cl.password_auth_callback` section in the code.
+
 ### 3. Add Your Documents
 
 Place your PDF files in the `documents/` folder:
@@ -86,6 +102,19 @@ The Chainlit web interface provides:
 - Conversation history
 - Easy copy/paste functionality
 - Mobile-friendly design
+- Document upload via `/upload` command
+- Document selection dropdown in Settings
+
+**Uploading Documents:**
+1. Type `/upload` in the chat
+2. Select one or more PDF files when prompted
+3. Wait for the vector store to rebuild
+4. Start asking questions about your new documents
+
+**Switching Between Documents:**
+1. Click the Settings icon (⚙️) in the top right
+2. Select specific documents or "All Documents"
+3. The filter applies instantly without rebuilding the vector store
 
 Simply type your questions and get instant answers!
 
