@@ -1,0 +1,22 @@
+# Core Dependencies
+langgraph>=1.0.0
+langchain>=1.0.0
+langchain-core>=1.2.0
+langchain-community>=0.0.0
+langchain-text-splitters>=1.0.0
+
+# LLM Providers (choose one or both)
+langchain-openai>=0.0.0
+langchain-anthropic>=1.0.0
+
+# Vector Store
+langchain-chroma>=0.1.0
+chromadb>=0.4.0
+
+# Document Loaders
+pypdf>=3.0.0
+python-dotenv>=1.0.0
+
+# Chat Interface
+rich>=13.0.0
+chainlit>=1.0.0
